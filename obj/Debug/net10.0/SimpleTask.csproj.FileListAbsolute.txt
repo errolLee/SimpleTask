@@ -1,0 +1,14 @@
+C:\Users\lenovo\source\repos\SimpleTask\bin\Debug\net10.0\SimpleTask.exe
+C:\Users\lenovo\source\repos\SimpleTask\bin\Debug\net10.0\SimpleTask.deps.json
+C:\Users\lenovo\source\repos\SimpleTask\bin\Debug\net10.0\SimpleTask.runtimeconfig.json
+C:\Users\lenovo\source\repos\SimpleTask\bin\Debug\net10.0\SimpleTask.dll
+C:\Users\lenovo\source\repos\SimpleTask\bin\Debug\net10.0\SimpleTask.pdb
+C:\Users\lenovo\source\repos\SimpleTask\obj\Debug\net10.0\SimpleTask.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lenovo\source\repos\SimpleTask\obj\Debug\net10.0\SimpleTask.AssemblyInfoInputs.cache
+C:\Users\lenovo\source\repos\SimpleTask\obj\Debug\net10.0\SimpleTask.AssemblyInfo.cs
+C:\Users\lenovo\source\repos\SimpleTask\obj\Debug\net10.0\SimpleTask.csproj.CoreCompileInputs.cache
+C:\Users\lenovo\source\repos\SimpleTask\obj\Debug\net10.0\SimpleTask.dll
+C:\Users\lenovo\source\repos\SimpleTask\obj\Debug\net10.0\refint\SimpleTask.dll
+C:\Users\lenovo\source\repos\SimpleTask\obj\Debug\net10.0\SimpleTask.pdb
+C:\Users\lenovo\source\repos\SimpleTask\obj\Debug\net10.0\SimpleTask.genruntimeconfig.cache
+C:\Users\lenovo\source\repos\SimpleTask\obj\Debug\net10.0\ref\SimpleTask.dll
